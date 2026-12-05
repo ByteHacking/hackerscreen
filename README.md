@@ -1,6 +1,6 @@
 # HACKERSCREEN
 
-Weekly CVE recap pages from the Byte channel (@byte_in_30s). Each page is a single self-contained HTML file, no external scripts.
+Weekly CVE recap pages from the ByteHacking channel (@ByteHacking). Each page is a single self-contained HTML file, no external scripts.
 
 | Week | Page | Thumbnail |
 |---|---|---|
@@ -11,6 +11,6 @@ Weekly CVE recap pages from the Byte channel (@byte_in_30s). Each page is a sing
 | W45 | HACKERSCREEN — Week 45 (video only) | ![W45](thumbs/HackerScreen_2026-W45_thumb.png) |
 | W44 | [HACKERSCREEN — Week 44 (2026-10-23 → 2026-10-30)](HackerScreen_2026-W44.html) | ![W44](thumbs/HackerScreen_2026-W44_thumb.png) |
 
-Live site: https://bytein30s.github.io/hackerscreen/
+Live site: https://bytehacking.github.io/hackerscreen/
 
 Request/PoC snippets in the pages are illustrative and point at reserved `.example` / `.local` hosts. For education and defensive awareness only.
