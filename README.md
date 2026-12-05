@@ -1,6 +1,6 @@
 # HACKERSCREEN
 
-Weekly CVE recap pages from the ByteHacking channel (@ByteHacking). Each page is a single self-contained HTML file, no external scripts.
+Weekly CVE recap pages from the ByteHacking YouTube channel (https://www.youtube.com/channel/UCkVzHx5rdaKLytRytMiD6tA). Each page is a single self-contained HTML file, no external scripts.
 
 | Week | Page | Thumbnail |
 |---|---|---|
